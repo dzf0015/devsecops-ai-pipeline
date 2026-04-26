@@ -1,0 +1,14 @@
+name: CI Security Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  build-test-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Placeholder test step
+        run: echo "Run unit tests, linting, and security scans here."
